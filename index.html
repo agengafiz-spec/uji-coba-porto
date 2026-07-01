@@ -1,0 +1,1858 @@
+<!-- Portfolio - Koleksi Proyek Terbaik -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AESTHETICA | Selected Works</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1c1c1a",
+                    "secondary-fixed": "#ffdea5",
+                    "on-tertiary-fixed": "#1c1c1a",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#444748",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#31302e",
+                    "tertiary": "#000000",
+                    "on-primary-fixed": "#1c1b1b",
+                    "background": "#fcf9f5",
+                    "surface-tint": "#5f5e5e",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface": "#fcf9f5",
+                    "on-primary-fixed-variant": "#474746",
+                    "surface-dim": "#dcdad6",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-secondary-fixed": "#261900",
+                    "primary-container": "#1c1b1b",
+                    "surface-variant": "#e5e2de",
+                    "on-tertiary-container": "#858480",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fed488",
+                    "tertiary-fixed-dim": "#c8c6c2",
+                    "on-error-container": "#93000a",
+                    "secondary": "#775a19",
+                    "on-secondary-container": "#785a1a",
+                    "on-secondary": "#ffffff",
+                    "outline": "#747878",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "inverse-on-surface": "#f3f0ec",
+                    "on-primary-container": "#858383",
+                    "surface-container-high": "#eae8e4",
+                    "tertiary-fixed": "#e5e2de",
+                    "surface-container": "#f0ede9",
+                    "surface-bright": "#fcf9f5",
+                    "on-tertiary-fixed-variant": "#474744",
+                    "tertiary-container": "#1c1c1a",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#e5e2de",
+                    "primary": "#000000",
+                    "outline-variant": "#c4c7c7",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#c8c6c5",
+                    "on-surface": "#1c1c1a",
+                    "surface-container-low": "#f6f3ef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "gutter": "32px",
+                    "margin-tablet": "40px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+        .project-card:hover img {
+            transform: scale(1.05);
+        }
+        .filter-btn.active {
+            color: #000000;
+            border-bottom: 1px solid #000000;
+        }
+        .transition-slow {
+            transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-on-surface/10">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm tracking-tighter text-on-surface" href="#">AESTHETICA</a>
+<nav class="hidden md:flex items-center space-x-12">
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-primary transition-colors duration-300" href="#">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-8 py-3 hover:opacity-80 transition-opacity">
+                Inquiry
+            </button>
+</div>
+</header>
+<main class="pt-40 pb-40 max-w-container-max mx-auto px-margin-desktop">
+<!-- Minimal Header -->
+<div class="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-12">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Selected Works</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    A curated archive of architectural precision and interior serenity. Each project represents our commitment to the quiet luxury of space.
+                </p>
+</div>
+<!-- Interactive Category Filter -->
+<div class="flex flex-wrap gap-x-8 gap-y-4 border-b border-on-surface/5 pb-2" id="filter-container">
+<button class="filter-btn active font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('all')">All</button>
+<button class="filter-btn font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('interior')">Interior</button>
+<button class="filter-btn font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('exterior')">Exterior</button>
+<button class="filter-btn font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('drafting')">Drafting</button>
+</div>
+</div>
+<!-- Gallery Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter" id="project-grid">
+<!-- Project 1: Large Featured Interior -->
+<div class="md:col-span-8 group project-card cursor-pointer overflow-hidden relative" data-category="interior">
+<div class="aspect-[16/9] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A spacious, high-end minimalist living room featuring a floor-to-ceiling glass wall overlooking a misty forest. The interior is defined by a monolithic limestone fireplace, a low-profile charcoal velvet sofa, and soft, ambient architectural lighting. The color palette is neutral with soft beiges and deep grays, captured in a clean, editorial architectural photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf1qhYyM5BHRFCJ3uV0SaLWTKb9x68rzyIcb3TxCVSb2shOjcK-7hs6tirbRq3j0IK-zwgXhmaUhTvl-6-OAOVGdu4TCgq3NoxdPEIc2n1XkVk0Iect5b3bWETVJW6uuI3Ikfd02HyZ4gEAOiSYbqEKDnZb0qhXX1yiGRrkSIYzr9gnLDXL0FUT-qsc3Gq-DFtTe7CV_LbV68-ztTLN0A6FIqUklBJJGI5A2c2yBFM47ZzhjT9k69MGva3m8HmLbPjlKxa9h8uOtrI"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Interior | Residential</p>
+<h3 class="font-headline-md text-headline-md">Lumina Residence</h3>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Project 2: Vertical Exterior -->
+<div class="md:col-span-4 group project-card cursor-pointer overflow-hidden" data-category="exterior">
+<div class="aspect-[3/4] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A vertical composition of a brutalist-inspired concrete villa at twilight. The structure features sharp, clean angles and a recessed balcony with warm integrated LED lighting that casts soft glows against the raw texture of the concrete. The sky is a deep, velvety indigo, creating a stark, high-contrast silhouette. The overall mood is silent and monumental." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBShGxZagHc_P45uNuC2FCb3Lvd5dRUFNj5F132MoS47y9OkK3O_QHnjuRvNJokp_E0lzDmoa-RxUgRtEd5rAVdFR6kWZBucuGJ6at8SXYn68ZsDFPgH1_58sp1s-c7nXvUStWCEMLSAykl7_lbK8GQ1h3H2jtIkC5XmZEQ6ftdh1u3eNdatIlKG0sHiZRfGf5AOMG7dCjj_P-54bdwCa6lbFhKjr9nWK7pH1DD-eq9e9s4tCeL2RBgVGOp8PbKvhMa2-DVSnA7iibQ"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Exterior | Coastal</p>
+<h3 class="font-headline-sm text-headline-sm">The Monolith House</h3>
+</div>
+</div>
+<!-- Project 3: Drafting/Detail -->
+<div class="md:col-span-4 group project-card cursor-pointer overflow-hidden" data-category="drafting">
+<div class="aspect-[1/1] overflow-hidden bg-surface-variant border border-on-surface/5">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A high-precision architectural technical drawing or blueprint displayed on a digital screen. The layout shows intricate cross-sections of a modern staircase with clean white lines on a dark slate background. The image evokes a sense of technical mastery and professional drafting expertise, emphasizing precision, scale, and meticulous planning within the design process." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1xfZ5cu-eYdQj_Otlx7SIvToYxBDq3Nn6AZ62Y90RoGG1RJs9vrKlcSybpJMqUVD_aZ1IFx0n7w6jP7GGWCJPn7tuW8GfaNxSVGPlRrHtg5F1GXLaPkSZO2fEf-Bi37wD5WCsG2A7AuELfMHk6RCe_ylCANrrqfuzaQu8kGekQePISA2YrtHmKva3nSki5yUgJrBhJXuQ8x10psWyY4Pq9o_Wl5PKs0Njn1pPnpbNNVFkJVHCGuM94rzUlFMNBYvXW8NoylFujCBO"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Drafting | Technical</p>
+<h3 class="font-headline-sm text-headline-sm">Structural Nucleus</h3>
+</div>
+</div>
+<!-- Project 4: Wide Exterior -->
+<div class="md:col-span-8 group project-card cursor-pointer overflow-hidden" data-category="exterior">
+<div class="aspect-[16/9] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A wide-angle exterior shot of a modern pavilion-style home integrated into a desert landscape. The building uses natural stone walls and large cantilevers that provide deep shade. Soft golden hour light illuminates the reddish sand and the clean, horizontal lines of the architecture. The scene is tranquil, emphasizing the harmony between the built environment and nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjZlkqiMMIry_tn115iaxclQJIMXvTmHHLxMSzUoI7aDg0pI_Gnj6MHTashVALNhKtNOLKcuMlwuQh9cllFFEigTtYPn_GswIEgcvbOy12Q0i4Uf7QrlQtmC3HuPsbgU01D7SQSiNVPbtuPZoyD_GoIIH0ebVGxC0ipa44iqdMZEI-gbSGxbnhDVQGc45UN42mrK3EetCfFhYOX6x4oxZ722NXEDn41Y6Lez6EeFlcRqJ52XihWJqeJyhIFmG7HxCN7ttVs2wSGHsp"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Exterior | Desert</p>
+<h3 class="font-headline-md text-headline-md">Solstice Pavilion</h3>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Project 5: Interior Detail -->
+<div class="md:col-span-6 group project-card cursor-pointer overflow-hidden" data-category="interior">
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A close-up interior shot focusing on material textures. A slab of matte white marble meets a dark-stained oak cabinetry with a hidden handle. A single ceramic vase sits on the counter, holding a dried sculptural branch. The lighting is soft and directional, coming from a nearby window, creating gentle shadows and highlighting the high-quality craftsmanship of the finishes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHrIrNRHUy2Mgbd3USAtTsET15n_uFENc4ycPQCf4fA3V2V_-OkhODPkI0fU5KV0ak_1MpmnIqt8-Jd04FO_ZCY1TMt3eKXLL8cm0fyvJpxiBpezsJgEbNVFVwoBynCW4kDFV38N_Rxhz6q_EP8TT198DfPuP6ZdbP3XtlRqE1_oBLjJR5SSlGLxSijvr-kSB3-TJBlZY5dfu3XhONoTqux1yPfJH8CaNue2ReQydz47OIinWsZ07A2Cb95w4FW5J8zt4BAlViV6lU"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Interior | Details</p>
+<h3 class="font-headline-sm text-headline-sm">Tactile Symphony</h3>
+</div>
+</div>
+<!-- Project 6: Drafting/Layout -->
+<div class="md:col-span-6 group project-card cursor-pointer overflow-hidden" data-category="drafting">
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="An artistic architectural site plan rendering with a minimalist aesthetic. The drawing uses soft gray washes and crisp black lines to define a residential compound surrounded by structured gardens. Topographical lines are subtly visible, creating a sense of depth and terrain. The presentation is clean, museum-quality, and emphasizes a high-level conceptual overview of a project." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEmKoTt1sAwj78_JGWJvTxETcfbfoE2aRRqFZOCNoF-20JR2DzZEXJ08DeVgLJVqfSVZOgEiBL8LHKrCms3IAomJoElxJx61AIEn1F9fgKSggHSrJSZSg97m4vyHKIw8vvF3uWiRGwZEJMatz1yj_iq6w2IJBBMkx6HH7lXMc4RMunecPTBeqa2LQQ3FpQz3RntI4QLqO-x3dZjLsNIQgVuv3CBCW5PvYdkM5G2k8sJP__n9puye7x9eVIzdorsgbemhQ26v_GZqId"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Drafting | Urban Planning</p>
+<h3 class="font-headline-sm text-headline-sm">Site Integration III</h3>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-on-surface/10 py-20">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-4">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-8">AESTHETICA</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-8">
+                    Crafting timeless environments through intentional design and architectural excellence.
+                </p>
+</div>
+<div class="md:col-span-2 md:col-start-7">
+<h4 class="font-label-caps text-label-caps text-primary mb-6">Studio</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Portfolio</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-caps text-label-caps text-primary mb-6">Social</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-caps text-label-caps text-primary mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms</a></li>
+</ul>
+</div>
+<div class="md:col-span-12 mt-20 pt-8 border-t border-on-surface/5">
+<p class="font-label-caps text-[10px] text-on-tertiary-container tracking-widest">
+                    © 2024 AESTHETICA ARCHITECTURAL STUDIO. ALL RIGHTS RESERVED.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        function filterProjects(category) {
+            // Update UI buttons
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active', 'text-primary');
+                btn.classList.add('text-on-surface-variant');
+            });
+            event.target.classList.add('active', 'text-primary');
+            event.target.classList.remove('text-on-surface-variant');
+
+            // Filter grid items
+            const projects = document.querySelectorAll('.project-card');
+            projects.forEach(project => {
+                if (category === 'all' || project.getAttribute('data-category') === category) {
+                    project.style.display = 'block';
+                    setTimeout(() => {
+                        project.style.opacity = '1';
+                        project.style.transform = 'translateY(0)';
+                    }, 50);
+                } else {
+                    project.style.opacity = '0';
+                    project.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        project.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+
+        // Project detail "navigation" micro-interaction
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('click', () => {
+                document.body.style.opacity = '0';
+                document.body.style.transition = 'opacity 0.5s ease-in-out';
+                setTimeout(() => {
+                    // Logic would navigate here
+                    location.reload(); 
+                }, 500);
+            });
+        });
+    </script>
+</body></html>
+
+<!-- Beranda - Portofolio Desain Arsitektur -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AESTHETICA | Architectural Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-background": "#1c1c1a",
+                "secondary-fixed": "#ffdea5",
+                "on-tertiary-fixed": "#1c1c1a",
+                "error-container": "#ffdad6",
+                "on-surface-variant": "#444748",
+                "on-error": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "inverse-surface": "#31302e",
+                "tertiary": "#000000",
+                "on-primary-fixed": "#1c1b1b",
+                "background": "#fcf9f5",
+                "surface-tint": "#5f5e5e",
+                "primary-fixed-dim": "#c8c6c5",
+                "surface": "#fcf9f5",
+                "on-primary-fixed-variant": "#474746",
+                "surface-dim": "#dcdad6",
+                "secondary-fixed-dim": "#e9c176",
+                "on-secondary-fixed": "#261900",
+                "primary-container": "#1c1b1b",
+                "surface-variant": "#e5e2de",
+                "on-tertiary-container": "#858480",
+                "on-primary": "#ffffff",
+                "secondary-container": "#fed488",
+                "tertiary-fixed-dim": "#c8c6c2",
+                "on-error-container": "#93000a",
+                "secondary": "#775a19",
+                "on-secondary-container": "#785a1a",
+                "on-secondary": "#ffffff",
+                "outline": "#747878",
+                "on-secondary-fixed-variant": "#5d4201",
+                "inverse-on-surface": "#f3f0ec",
+                "on-primary-container": "#858383",
+                "surface-container-high": "#eae8e4",
+                "tertiary-fixed": "#e5e2de",
+                "surface-container": "#f0ede9",
+                "surface-bright": "#fcf9f5",
+                "on-tertiary-fixed-variant": "#474744",
+                "tertiary-container": "#1c1c1a",
+                "primary-fixed": "#e5e2e1",
+                "surface-container-highest": "#e5e2de",
+                "primary": "#000000",
+                "outline-variant": "#c4c7c7",
+                "error": "#ba1a1a",
+                "inverse-primary": "#c8c6c5",
+                "on-surface": "#1c1c1a",
+                "surface-container-low": "#f6f3ef"
+            },
+            "borderRadius": {
+                "DEFAULT": "0px",
+                "lg": "0px",
+                "xl": "0px",
+                "full": "9999px"
+            },
+            "spacing": {
+                "margin-desktop": "80px",
+                "margin-mobile": "20px",
+                "container-max": "1440px",
+                "unit": "8px",
+                "gutter": "32px",
+                "margin-tablet": "40px"
+            },
+            "fontFamily": {
+                "headline-sm": ["Playfair Display"],
+                "body-lg": ["Montserrat"],
+                "body-md": ["Montserrat"],
+                "headline-md": ["Playfair Display"],
+                "display-lg-mobile": ["Playfair Display"],
+                "display-lg": ["Playfair Display"],
+                "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        .text-stroke {
+            -webkit-text-stroke: 1px currentColor;
+            color: transparent;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-on-surface/10">
+<div class="flex justify-between items-center h-20 px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm tracking-tighter text-on-surface" href="#">AESTHETICA</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-primary transition-colors duration-300" href="#portfolio">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#services">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<button class="px-8 py-3 bg-primary text-on-primary font-label-caps text-label-caps hover:opacity-80 transition-opacity active:opacity-60">
+                Inquiry
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 hover:scale-105" data-alt="A cinematic, high-resolution shot of a sprawling modern architectural masterpiece at dusk. The building features vast glass walls, cantilevered concrete overhangs, and warm interior lighting that spills onto a minimalist stone patio. The sky is a deep twilight blue, contrasting with the soft beige and charcoal tones of the structure. The overall mood is one of quiet luxury and architectural precision, consistent with a high-end minimalist design system." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtNC8242XoAbEq-LBAKCoDlZqOsoRf36453UHMEiTNT_owhXZUQSHoKvRrJ4mvclJTLVCb_9M-Ibuh_h75wLvLWIH41likm-5sA1z1mn-923ITy_Px4JAtJXdaOARvWECLAe6-nfPRg_d4gYawsvRrFXtuWnMl91xGixKg8CFBETm3plBVbB3m-xOqI7esdQa4E_oLd3Rok1XikRGG85DiI7JpJNJEGaZeNYBcJ9ZBAcgJOETGXSdwMpFTjIX1XIhmSSWTzlIOR-2l')"></div>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<div class="relative z-10 px-5 md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-4xl">
+<h1 class="font-display-lg-mobile md:text-display-lg md:font-display-lg text-white mb-8 reveal">
+                    Defining the Luxury <br/>of <span class="italic font-normal">Space</span>
+</h1>
+<p class="font-body-lg text-body-lg text-white/80 max-w-xl mb-12 reveal" style="transition-delay: 200ms;">
+                    We craft architectural narratives where minimalism meets emotion. Precision-engineered spaces designed for the contemporary lifestyle.
+                </p>
+<div class="reveal" style="transition-delay: 400ms;">
+<a class="inline-flex items-center gap-4 group" href="#portfolio">
+<span class="px-10 py-5 bg-white text-primary font-label-caps text-label-caps group-hover:bg-primary group-hover:text-white transition-all duration-300">View Projects</span>
+<span class="material-symbols-outlined text-white group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce opacity-50">
+<span class="font-label-caps text-[10px] tracking-widest text-white">SCROLL</span>
+<div class="w-[1px] h-10 bg-white"></div>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-40 bg-surface" id="about">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 reveal">
+<span class="font-label-caps text-label-caps text-on-tertiary-container block mb-6">OUR PHILOSOPHY</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">Modern Minimalism is more than an aesthetic—it is a discipline of clarity.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                    At AESTHETICA, we believe that every line serves a purpose. Our approach removes the superfluous to celebrate the essential, creating environments that promote tranquility, focus, and enduring value.
+                </p>
+<div class="flex gap-12 mt-12">
+<div>
+<div class="font-headline-sm text-headline-sm text-primary">15+</div>
+<div class="font-label-caps text-[10px] text-on-tertiary-container">YEARS OF DESIGN</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary">240</div>
+<div class="font-label-caps text-[10px] text-on-tertiary-container">PROJECTS COMPLETED</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 reveal" style="transition-delay: 300ms;">
+<div class="aspect-[4/5] relative">
+<img class="w-full h-full object-cover" data-alt="A black and white close-up shot of a minimalist concrete staircase with sharp, clean lines and dramatic lighting. Shadows create geometric patterns against the smooth surface, emphasizing the sculptural quality of architectural design. The image reflects professional authority and the 'Modern Minimalism' philosophy of AESTHETICA." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC03_kxwgB8k9SA7o1h3rFP1aKi8YhUZyJ_2eeo4KGHgYTzjVWq_hN1pFsWRLWSqetA2CNRXSiRZQ0M64wq2-3eMCW6ejoxppva4ciZvTbhV99lwPki925PTsIMjUWj9_Nlw6huZGUWl_uiLdyOT4y7sZ1ye1jRDJVgR6pxjVORPFNw1BRoRutHlo5Vu2wgjQEi0TU7wgGizJm1xGtnnrta-zKaTMGE8WRE-cl8rdQUm8-wYTrFM9iDX7OIX8c8wODqbX3HZvvIM3oW"/>
+<div class="absolute -bottom-8 -left-8 w-48 h-48 bg-primary p-8 hidden md:block">
+<span class="font-label-caps text-on-primary text-label-caps leading-tight block">ESTABLISHED IN THE PURSUIT OF PERFECTION.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-40 bg-surface-container-low" id="services">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-24 reveal">
+<h2 class="font-headline-md text-headline-md text-on-surface">Multidisciplinary Excellence</h2>
+<div class="w-12 h-[2px] bg-primary mx-auto mt-6"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface p-12 border border-on-surface/5 group hover:bg-primary transition-all duration-500 reveal">
+<div class="mb-12">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-5xl transition-colors duration-500">deck</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-6 text-on-surface group-hover:text-on-primary transition-colors duration-500">Exterior Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-primary/70 transition-colors duration-500 mb-8">
+                        Sculpting structures that harmonize with their surroundings through innovative materials and bold silhouettes.
+                    </p>
+<div class="h-px w-0 group-hover:w-full bg-on-primary transition-all duration-500"></div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface p-12 border border-on-surface/5 group hover:bg-primary transition-all duration-500 reveal" style="transition-delay: 150ms;">
+<div class="mb-12">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-5xl transition-colors duration-500">chair_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-6 text-on-surface group-hover:text-on-primary transition-colors duration-500">Interior Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-primary/70 transition-colors duration-500 mb-8">
+                        Curating bespoke interior experiences defined by tactile textures, intentional lighting, and a neutral, calming palette.
+                    </p>
+<div class="h-px w-0 group-hover:w-full bg-on-primary transition-all duration-500"></div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface p-12 border border-on-surface/5 group hover:bg-primary transition-all duration-500 reveal" style="transition-delay: 300ms;">
+<div class="mb-12">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-5xl transition-colors duration-500">architecture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-6 text-on-surface group-hover:text-on-primary transition-colors duration-500">Technical Drafting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-primary/70 transition-colors duration-500 mb-8">
+                        High-precision architectural blueprints and BIM modeling that bridge the gap between visionary concept and reality.
+                    </p>
+<div class="h-px w-0 group-hover:w-full bg-on-primary transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="py-40" id="portfolio">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row md:justify-between md:items-end mb-20 gap-8 reveal">
+<div>
+<span class="font-label-caps text-label-caps text-on-tertiary-container block mb-4">SELECTED WORKS</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Curated Environments</h2>
+</div>
+<a class="font-label-caps text-label-caps border-b border-primary pb-2 hover:opacity-70 transition-opacity" href="#">EXPLORE ALL PROJECTS</a>
+</div>
+<div class="grid md:grid-cols-12 gap-gutter">
+<!-- Project 1 -->
+<div class="md:col-span-8 group overflow-hidden reveal">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="A wide-angle exterior view of a modernist villa with an infinity pool reflecting a minimalist glass facade. The lighting is low and warm, creating a high-contrast architectural photograph with deep blacks and bright whites. The composition spans the entire frame, showcasing the scale and quiet authority of the design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqPjzaOIq5TmuvupdCDzPcWqNODlQxm7b-f0msn12mtn3L_RUmtEgr8nw9wkTP8xyR6QUiFyOBgPn1groDblRHPif99D25c6rKqhvRkcWCrNHTGXyobD0vpmSur8V3AyjMDOHFiBJAJoL2tNVvxz5Jfylw-FexSQc83uvMYLjJKen5hXKf3BNbZo0vO5sephhtDh8bldWcJYC24hz2-GadE-_ercY4mDV8r7lCROOmn46GP-e1xrQ9bpNbY2tDJflAlY3SK3TnSXic"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">THE REFLECTION VILLA</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">EXTERIOR / MALIBU</p>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="md:col-span-4 group overflow-hidden reveal" style="transition-delay: 200ms;">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="An interior shot of a minimalist living room featuring a single designer lounge chair, a large abstract black painting, and a thin-framed floor-to-ceiling window. Soft, natural morning light creates long, subtle shadows on the light oak floor. The scene is incredibly peaceful, emphasizing a 'less is more' lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrsbxP7ZEicMB3fJvUgnEYRGcW0lgFev71QXKoW2NTYmD514XHrKrAg6jaqrWuRqu3kQufPcgKJuqXOPAdMTR7_q9qipPIE9ItVptJ_qiVY2r_0bBmS4Dvvfx0NTxlBSvEz-Jgi7Uv_bmGGYZlidpCt0eeajClvww1Ui7Y4N7TsbWLHP8_hls2udl6gFbapomPtZEuAvXs3OXJ0qf0tG-CI7tiu1ORT7V6I-W8_j1zVfzTqS2Ozcm5WpAt7iI_eegAMICGz3SxoAo_"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">ZEN APARTMENT</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">INTERIOR / TOKYO</p>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="md:col-span-5 group overflow-hidden reveal" style="transition-delay: 100ms;">
+<div class="aspect-square relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="A high-tech technical drafting workshop showing a sleek wooden desk with a minimalist computer setup and detailed architectural blueprints laid out. The workspace is illuminated by a single warm desk lamp, creating a mood of professional craftsmanship and attention to detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhZYtItb75s4CdwrNIomga2r-ndWwaRiIiDRZCSvrrhBmpGDy-rm4WMWwN1erwoUpaH1gvyW47WdjsL_fyGhShyYMKXML-0hCtzxt13B3jvwKteo1AO6LF9Ey0Tvgl3CFsE5OIbgO2enJOzthKxBXtN4KFUJ78nOtl4wauaXQj_QfMRTOjWJ2vNKNaaBD2UQASuFUGAAO2OaeS8mr6bT9ZYy0YUWh6NvEeLZEL8mdu_Zdh2Q7c2SgMISEOuih1PzU0uP1q7IcDTysj"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">STUDIO MANIFESTO</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">DRAFTING / LONDON</p>
+</div>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="md:col-span-7 group overflow-hidden reveal" style="transition-delay: 300ms;">
+<div class="aspect-[16/9] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="A contemporary concrete museum building with sharp, intersecting geometric volumes. The facade features horizontal slit windows that create a rhythmic pattern. The building is surrounded by a sea of white gravel and a single olive tree, representing a perfect union of architectural minimalism and nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwqtqLzE8HmOsmt8vlVZEsCoSWCEqy-4c7JBP0fkoMXggz2o9e0cWFoyxk7bqafXVnj0boKkuMdD-F42T1RUbjIGE4eQqb5uMiJKR8an4pjA0JbsXP1mpRnTL_CgEu7-kxV60Gk1rYXe_v3lrQWZMXaFDPAawIXm9qSoaFF-BptfqVcb0I2cL70QaMJLRDIa133K6eXN25kktW3nC2awtta98tEGEreJpznqttsUwW1r3s0zwYERnpNFEN23nWRISQH0cwtowdosKO"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">MONOLITH CENTER</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">COMMERCIAL / MILAN</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-40 bg-on-background text-white">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto text-center reveal">
+<span class="material-symbols-outlined text-surface-variant text-5xl mb-12">format_quote</span>
+<div class="relative overflow-hidden h-64" id="testimonial-slider">
+<div class="testimonial-item absolute inset-0 transition-opacity duration-1000">
+<p class="font-headline-md text-headline-md mb-12 max-w-3xl mx-auto leading-tight">
+                        "AESTHETICA transformed our vision into a structural reality that feels both timeless and innovative."
+                    </p>
+<div class="font-label-caps text-label-caps text-surface-variant">ELIAS VANCE | CEO, VANCE PROPERTIES</div>
+</div>
+<div class="testimonial-item absolute inset-0 transition-opacity duration-1000 opacity-0">
+<p class="font-headline-md text-headline-md mb-12 max-w-3xl mx-auto leading-tight">
+                        "The precision in their drafting and the elegance of their interior choice is simply unparalleled."
+                    </p>
+<div class="font-label-caps text-label-caps text-surface-variant">SARAH JENKINS | PRIVATE COLLECTOR</div>
+</div>
+</div>
+<div class="flex justify-center gap-4 mt-12">
+<button class="w-12 h-12 border border-white/20 flex items-center justify-center hover:bg-white hover:text-primary transition-all" onclick="prevTestimonial()">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 border border-white/20 flex items-center justify-center hover:bg-white hover:text-primary transition-all" onclick="nextTestimonial()">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-40 bg-surface relative overflow-hidden" id="contact">
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary to-transparent"></div>
+</div>
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto text-center reveal">
+<h2 class="font-display-lg-mobile md:text-display-lg md:font-display-lg text-on-surface mb-12">
+                Let's Build Your <br/>Dream Space
+            </h2>
+<div class="flex flex-col md:flex-row justify-center gap-6">
+<a class="px-12 py-5 bg-primary text-on-primary font-label-caps text-label-caps hover:bg-on-surface-variant transition-colors" href="mailto:hello@aesthetica.com">START A CONVERSATION</a>
+<a class="px-12 py-5 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-colors" href="#portfolio">VIEW ALL PROJECTS</a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-on-background py-20 border-t border-on-surface/10 dark:border-surface/10">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-4 mb-12 md:mb-0">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-surface mb-8 block" href="#">AESTHETICA</a>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container max-w-xs">
+                    Global studio crafting architectural minimalist spaces with precision and passion.
+                </p>
+</div>
+<div class="md:col-span-2 mb-12 md:mb-0">
+<h5 class="font-label-caps text-label-caps text-on-surface dark:text-surface mb-6">STUDIO</h5>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">About</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Projects</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">News</a></li>
+</ul>
+</div>
+<div class="md:col-span-2 mb-12 md:mb-0">
+<h5 class="font-label-caps text-label-caps text-on-surface dark:text-surface mb-6">CONNECT</h5>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">LinkedIn</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Vimeo</a></li>
+</ul>
+</div>
+<div class="md:col-span-4">
+<h5 class="font-label-caps text-label-caps text-on-surface dark:text-surface mb-6">LEGAL</h5>
+<ul class="space-y-4 mb-12">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+<p class="font-body-md text-[12px] text-on-surface-variant/60 dark:text-on-tertiary-container/40">
+                    © 2024 AESTHETICA ARCHITECTURAL STUDIO. ALL RIGHTS RESERVED.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Scroll Reveal Interaction
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Testimonial Slider Logic
+        let currentTestimonial = 0;
+        const items = document.querySelectorAll('.testimonial-item');
+
+        function showTestimonial(index) {
+            items.forEach((item, i) => {
+                item.style.opacity = i === index ? '1' : '0';
+                item.style.pointerEvents = i === index ? 'auto' : 'none';
+            });
+        }
+
+        function nextTestimonial() {
+            currentTestimonial = (currentTestimonial + 1) % items.length;
+            showTestimonial(currentTestimonial);
+        }
+
+        function prevTestimonial() {
+            currentTestimonial = (currentTestimonial - 1 + items.length) % items.length;
+            showTestimonial(currentTestimonial);
+        }
+
+        // Auto-advance testimonials
+        setInterval(nextTestimonial, 6000);
+
+        // Simple Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>
+
+<!-- Kontak - Mulai Proyek Anda -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | AESTHETICA</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1c1c1a",
+                    "secondary-fixed": "#ffdea5",
+                    "on-tertiary-fixed": "#1c1c1a",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#444748",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#31302e",
+                    "tertiary": "#000000",
+                    "on-primary-fixed": "#1c1b1b",
+                    "background": "#fcf9f5",
+                    "surface-tint": "#5f5e5e",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface": "#fcf9f5",
+                    "on-primary-fixed-variant": "#474746",
+                    "surface-dim": "#dcdad6",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-secondary-fixed": "#261900",
+                    "primary-container": "#1c1b1b",
+                    "surface-variant": "#e5e2de",
+                    "on-tertiary-container": "#858480",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fed488",
+                    "tertiary-fixed-dim": "#c8c6c2",
+                    "on-error-container": "#93000a",
+                    "secondary": "#775a19",
+                    "on-secondary-container": "#785a1a",
+                    "on-secondary": "#ffffff",
+                    "outline": "#747878",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "inverse-on-surface": "#f3f0ec",
+                    "on-primary-container": "#858383",
+                    "surface-container-high": "#eae8e4",
+                    "tertiary-fixed": "#e5e2de",
+                    "surface-container": "#f0ede9",
+                    "surface-bright": "#fcf9f5",
+                    "on-tertiary-fixed-variant": "#474744",
+                    "tertiary-container": "#1c1c1a",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#e5e2de",
+                    "primary": "#000000",
+                    "outline-variant": "#c4c7c7",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#c8c6c5",
+                    "on-surface": "#1c1c1a",
+                    "surface-container-low": "#f6f3ef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "gutter": "32px",
+                    "margin-tablet": "40px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .form-input-line {
+            border-bottom: 1px solid #1c1c1a;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            background: transparent;
+            padding: 12px 0;
+            transition: border-color 0.3s ease;
+        }
+        .form-input-line:focus {
+            outline: none;
+            border-bottom: 2px solid #1c1c1a;
+            box-shadow: none;
+        }
+        .nav-link-hover::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: currentColor;
+            transition: width 0.3s ease;
+        }
+        .nav-link-hover:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-on-surface/10">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm tracking-tighter text-on-surface" href="/">AESTHETICA</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors relative nav-link-hover" href="#">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors relative nav-link-hover" href="#">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors relative nav-link-hover" href="#">About</a>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-caps text-label-caps hover:opacity-80 transition-opacity">
+                Inquiry
+            </button>
+</div>
+</nav>
+<main class="pt-40 pb-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Layout Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+<!-- Left: Contact Information -->
+<div class="md:col-span-5 flex flex-col space-y-16 animate-fade-in">
+<div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 leading-none">Contact Us</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        We welcome the opportunity to discuss your project. Let us translate your vision into a structural reality.
+                    </p>
+</div>
+<div class="space-y-12">
+<!-- Location -->
+<div class="group">
+<p class="font-label-caps text-label-caps text-on-tertiary-container mb-4">Location</p>
+<address class="not-italic font-headline-sm text-headline-sm">
+                            742 Minimalist Avenue,<br/>
+                            Design District, NY 10013
+                        </address>
+</div>
+<!-- Communication -->
+<div class="flex flex-col space-y-8">
+<div>
+<p class="font-label-caps text-label-caps text-on-tertiary-container mb-2">Inquiries</p>
+<a class="font-headline-sm text-headline-sm hover:text-secondary transition-colors underline decoration-1 underline-offset-8" href="mailto:studio@aesthetica.com">studio@aesthetica.com</a>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-tertiary-container mb-2">Telephone</p>
+<a class="font-headline-sm text-headline-sm" href="tel:+12125550198">+1 212 555 0198</a>
+</div>
+</div>
+<!-- Socials -->
+<div>
+<p class="font-label-caps text-label-caps text-on-tertiary-container mb-6">Connect</p>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-on-surface hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface hover:text-secondary transition-colors" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface hover:text-secondary transition-colors" href="#">Vimeo</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Contact Form -->
+<div class="md:col-start-7 md:col-span-6 mt-20 md:mt-0 relative">
+<!-- Subtle Background Texture Component -->
+<div class="absolute -top-12 -right-12 -left-12 -bottom-12 bg-surface-container-low opacity-50 z-0 border border-on-surface/5"></div>
+<form class="relative z-10 p-8 md:p-12 space-y-12 bg-surface">
+<div class="space-y-10">
+<!-- Name Field -->
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-tertiary-container block" for="name">Full Name</label>
+<input class="w-full form-input-line font-body-lg" id="name" name="name" placeholder="John Doe" required="" type="text"/>
+</div>
+<!-- Email Field -->
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-tertiary-container block" for="email">Email Address</label>
+<input class="w-full form-input-line font-body-lg" id="email" name="email" placeholder="email@example.com" required="" type="email"/>
+</div>
+<!-- Project Type Dropdown -->
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-tertiary-container block" for="project_type">Project Type</label>
+<select class="w-full form-input-line font-body-lg appearance-none cursor-pointer" id="project_type" name="project_type">
+<option disabled="" selected="" value="">Select a category</option>
+<option value="Interior">Interior Design</option>
+<option value="Exterior">Architectural Exterior</option>
+<option value="Drafting">Technical Drafting</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 bottom-3 pointer-events-none">expand_more</span>
+</div>
+<!-- Message Field -->
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-tertiary-container block" for="message">Project Details</label>
+<textarea class="w-full form-input-line font-body-lg resize-none" id="message" name="message" placeholder="Tell us about your vision..." rows="4"></textarea>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<button class="group flex items-center gap-4 bg-primary text-on-primary px-12 py-5 font-label-caps text-label-caps transition-all hover:pr-16 active:opacity-90" type="submit">
+                            Submit Inquiry
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_forward</span>
+</button>
+</div>
+</form>
+<!-- Map/Location Image Overlay -->
+<div class="mt-12 h-64 overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-700">
+<div class="bg-cover bg-center w-full h-full" data-alt="A highly sophisticated, top-down architectural blueprint rendering of a metropolitan city block, presented in soft beige and charcoal tones. The image has a clean, professional aesthetic with thin white grid lines overlaying the geometric shapes of building footprints. The lighting is diffused, giving it a calm, intellectual atmosphere that aligns with a high-end architecture firm's identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAv16--PlnrpWekiDgpUFo9NbI6zQgHD-AcVhI4_lcM-fOrDxyM9R-6vNwbYn42hw91kLIf-KmgH1P2CqkMr3h-Cg5ZuhScRSY_QV70snJ_LXMwx0V-u8UDUaVbJPA83i1ED6Q7C74kvSpxJLS-FnXlHL2JNBUDRPB916gGE4oKh7p_CJH28otvw605vX1kHQOEOCuK6zl77JeWhV9IuG3dSpoM3mcbwefS4_1F8aCk-Sr97ANGNKxPDnPWl5QBOsCJhIJRT_Cw9Ygd')"></div>
+<div class="absolute inset-0 bg-primary/5"></div>
+</div>
+</div>
+</div>
+<!-- Secondary Imagery / Atmosphere -->
+<section class="mt-40 grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1">
+<div class="w-full h-[600px] bg-cover bg-center" data-alt="An artistic close-up of high-quality architectural materials, including a smooth piece of dark Carrara marble, a sample of brushed bronze, and a fragment of light-colored oak wood. The objects are arranged in an asymmetrical, balanced composition on a soft cream-colored surface. Natural morning light casts soft, long shadows across the textures, evoking a sense of craftsmanship, luxury, and meticulous attention to detail in a modern architectural context." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDgJunqQ5xqU8U3idevh3adraD7-Xd9RFxzntSAlpF4m7jLXmBxt41dx3qfi4pIsjzntYpBtIcAvyyzIeptpj6FgloSIc1A6VcKP73WLiuWtYlXi43ErHxeb-xibAiLmVP_F5CqMXCZubBu-QDA0IieSiCgpXLh7LbU8DjrhJe5PwvBdzeiwlddJxctWH7iLT4OsaQdd8DC8EMHVcjv-cmXHjE9MIeKNqawQtbVrkVYRHCzru8EkKt1s-NLZqXDfmpe5Vpp0y44jH2O')"></div>
+</div>
+<div class="order-1 md:order-2 px-margin-mobile md:px-12">
+<h2 class="font-headline-md text-headline-md mb-6 italic">"Architecture is the learned game, correct and magnificent, of forms assembled in the light."</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Every consultation starts with an understanding of space and light. Our studio in Manhattan's Design District is open for private appointments. 
+                </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-on-surface/10 pt-20 pb-10">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-20">
+<div class="md:col-span-4">
+<span class="font-headline-sm text-headline-sm text-on-surface block mb-6">AESTHETICA</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    Crafting timeless spaces through architectural precision and minimalist integrity.
+                </p>
+</div>
+<div class="md:col-start-7 md:col-span-2">
+<p class="font-label-caps text-label-caps text-on-surface mb-6">Studio</p>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Portfolio</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">About</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<p class="font-label-caps text-label-caps text-on-surface mb-6">Legal</p>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<p class="font-label-caps text-label-caps text-on-surface mb-6">Social</p>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a></li>
+</ul>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-on-surface/5 pt-10">
+<p class="font-label-caps text-[10px] text-on-tertiary-container tracking-[0.2em]">
+                © 2024 AESTHETICA ARCHITECTURAL STUDIO. ALL RIGHTS RESERVED.
+            </p>
+</div>
+</footer>
+<!-- Form Submission Interaction -->
+<script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            btn.disabled = true;
+            btn.innerHTML = 'Sending...';
+            
+            // Artificial delay to simulate professional processing
+            setTimeout(() => {
+                btn.innerHTML = 'Sent Successfully';
+                btn.style.backgroundColor = '#775a19';
+                this.reset();
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.style.backgroundColor = '#000000';
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+
+        // Floating label effect for project dropdown
+        const select = document.getElementById('project_type');
+        select.addEventListener('change', function() {
+            if (this.value !== "") {
+                this.classList.add('text-on-surface');
+            }
+        });
+    </script>
+</body></html>
+
+<!-- Portfolio - Deskripsi Interaktif -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AESTHETICA | Selected Works</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&amp;family=Montserrat:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1c1c1a",
+                    "secondary-fixed": "#ffdea5",
+                    "on-tertiary-fixed": "#1c1c1a",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#444748",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#31302e",
+                    "tertiary": "#000000",
+                    "on-primary-fixed": "#1c1b1b",
+                    "background": "#fcf9f5",
+                    "surface-tint": "#5f5e5e",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface": "#fcf9f5",
+                    "on-primary-fixed-variant": "#474746",
+                    "surface-dim": "#dcdad6",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-secondary-fixed": "#261900",
+                    "primary-container": "#1c1b1b",
+                    "surface-variant": "#e5e2de",
+                    "on-tertiary-container": "#858480",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fed488",
+                    "tertiary-fixed-dim": "#c8c6c2",
+                    "on-error-container": "#93000a",
+                    "secondary": "#775a19",
+                    "on-secondary-container": "#785a1a",
+                    "on-secondary": "#ffffff",
+                    "outline": "#747878",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "inverse-on-surface": "#f3f0ec",
+                    "on-primary-container": "#858383",
+                    "surface-container-high": "#eae8e4",
+                    "tertiary-fixed": "#e5e2de",
+                    "surface-container": "#f0ede9",
+                    "surface-bright": "#fcf9f5",
+                    "on-tertiary-fixed-variant": "#474744",
+                    "tertiary-container": "#1c1c1a",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#e5e2de",
+                    "primary": "#000000",
+                    "outline-variant": "#c4c7c7",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#c8c6c5",
+                    "on-surface": "#1c1c1a",
+                    "surface-container-low": "#f6f3ef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "gutter": "32px",
+                    "margin-tablet": "40px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+        .project-card:hover img {
+            transform: scale(1.05);
+        }
+        .filter-btn.active {
+            color: #000000;
+            border-bottom: 1px solid #000000;
+        }
+        .transition-slow {
+            transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-on-surface/10">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm tracking-tighter text-on-surface" href="#">AESTHETICA</a>
+<nav class="hidden md:flex items-center space-x-12">
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-primary transition-colors duration-300" href="#">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-8 py-3 hover:opacity-80 transition-opacity">
+                Inquiry
+            </button>
+</div>
+</header>
+<main class="pt-40 pb-40 max-w-container-max mx-auto px-margin-desktop">
+<!-- Minimal Header -->
+<div class="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-12">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Selected Works</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    A curated archive of architectural precision and interior serenity. Each project represents our commitment to the quiet luxury of space.
+                </p>
+</div>
+<!-- Interactive Category Filter -->
+<div class="flex flex-wrap gap-x-8 gap-y-4 border-b border-on-surface/5 pb-2" id="filter-container">
+<button class="filter-btn active font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('all')">All</button>
+<button class="filter-btn font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('interior')">Interior</button>
+<button class="filter-btn font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('exterior')">Exterior</button>
+<button class="filter-btn font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300 pb-1" onclick="filterProjects('drafting')">Drafting</button>
+</div>
+</div>
+<!-- Gallery Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter" id="project-grid">
+<!-- Project 1: Large Featured Interior -->
+<div class="md:col-span-8 group project-card cursor-pointer overflow-hidden relative" data-category="interior"><div class="project-overlay absolute inset-0 bg-primary/40 backdrop-blur-md opacity-0 transition-opacity duration-300 flex items-center justify-center p-8 z-10">
+<p class="text-on-primary font-headline-sm text-center">A study in concrete and light</p>
+</div>
+<div class="aspect-[16/9] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A spacious, high-end minimalist living room featuring a floor-to-ceiling glass wall overlooking a misty forest. The interior is defined by a monolithic limestone fireplace, a low-profile charcoal velvet sofa, and soft, ambient architectural lighting. The color palette is neutral with soft beiges and deep grays, captured in a clean, editorial architectural photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf1qhYyM5BHRFCJ3uV0SaLWTKb9x68rzyIcb3TxCVSb2shOjcK-7hs6tirbRq3j0IK-zwgXhmaUhTvl-6-OAOVGdu4TCgq3NoxdPEIc2n1XkVk0Iect5b3bWETVJW6uuI3Ikfd02HyZ4gEAOiSYbqEKDnZb0qhXX1yiGRrkSIYzr9gnLDXL0FUT-qsc3Gq-DFtTe7CV_LbV68-ztTLN0A6FIqUklBJJGI5A2c2yBFM47ZzhjT9k69MGva3m8HmLbPjlKxa9h8uOtrI"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Interior | Residential</p>
+<h3 class="font-headline-md text-headline-md">Lumina Residence</h3>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Project 2: Vertical Exterior -->
+<div class="md:col-span-4 group project-card cursor-pointer overflow-hidden relative" data-category="exterior"><div class="project-overlay absolute inset-0 bg-primary/40 backdrop-blur-md opacity-0 transition-opacity duration-300 flex items-center justify-center p-8 z-10">
+<p class="text-on-primary font-headline-sm text-center">Redefining coastal living</p>
+</div>
+<div class="aspect-[3/4] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A vertical composition of a brutalist-inspired concrete villa at twilight. The structure features sharp, clean angles and a recessed balcony with warm integrated LED lighting that casts soft glows against the raw texture of the concrete. The sky is a deep, velvety indigo, creating a stark, high-contrast silhouette. The overall mood is silent and monumental." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBShGxZagHc_P45uNuC2FCb3Lvd5dRUFNj5F132MoS47y9OkK3O_QHnjuRvNJokp_E0lzDmoa-RxUgRtEd5rAVdFR6kWZBucuGJ6at8SXYn68ZsDFPgH1_58sp1s-c7nXvUStWCEMLSAykl7_lbK8GQ1h3H2jtIkC5XmZEQ6ftdh1u3eNdatIlKG0sHiZRfGf5AOMG7dCjj_P-54bdwCa6lbFhKjr9nWK7pH1DD-eq9e9s4tCeL2RBgVGOp8PbKvhMa2-DVSnA7iibQ"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Exterior | Coastal</p>
+<h3 class="font-headline-sm text-headline-sm">The Monolith House</h3>
+</div>
+</div>
+<!-- Project 3: Drafting/Detail -->
+<div class="md:col-span-4 group project-card cursor-pointer overflow-hidden relative" data-category="drafting"><div class="project-overlay absolute inset-0 bg-primary/40 backdrop-blur-md opacity-0 transition-opacity duration-300 flex items-center justify-center p-8 z-10">
+<p class="text-on-primary font-headline-sm text-center">Precision in every line</p>
+</div>
+<div class="aspect-[1/1] overflow-hidden bg-surface-variant border border-on-surface/5">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A high-precision architectural technical drawing or blueprint displayed on a digital screen. The layout shows intricate cross-sections of a modern staircase with clean white lines on a dark slate background. The image evokes a sense of technical mastery and professional drafting expertise, emphasizing precision, scale, and meticulous planning within the design process." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1xfZ5cu-eYdQj_Otlx7SIvToYxBDq3Nn6AZ62Y90RoGG1RJs9vrKlcSybpJMqUVD_aZ1IFx0n7w6jP7GGWCJPn7tuW8GfaNxSVGPlRrHtg5F1GXLaPkSZO2fEf-Bi37wD5WCsG2A7AuELfMHk6RCe_ylCANrrqfuzaQu8kGekQePISA2YrtHmKva3nSki5yUgJrBhJXuQ8x10psWyY4Pq9o_Wl5PKs0Njn1pPnpbNNVFkJVHCGuM94rzUlFMNBYvXW8NoylFujCBO"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Drafting | Technical</p>
+<h3 class="font-headline-sm text-headline-sm">Structural Nucleus</h3>
+</div>
+</div>
+<!-- Project 4: Wide Exterior -->
+<div class="md:col-span-8 group project-card cursor-pointer overflow-hidden relative" data-category="exterior"><div class="project-overlay absolute inset-0 bg-primary/40 backdrop-blur-md opacity-0 transition-opacity duration-300 flex items-center justify-center p-8 z-10">
+<p class="text-on-primary font-headline-sm text-center">Harmony with the desert</p>
+</div>
+<div class="aspect-[16/9] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A wide-angle exterior shot of a modern pavilion-style home integrated into a desert landscape. The building uses natural stone walls and large cantilevers that provide deep shade. Soft golden hour light illuminates the reddish sand and the clean, horizontal lines of the architecture. The scene is tranquil, emphasizing the harmony between the built environment and nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjZlkqiMMIry_tn115iaxclQJIMXvTmHHLxMSzUoI7aDg0pI_Gnj6MHTashVALNhKtNOLKcuMlwuQh9cllFFEigTtYPn_GswIEgcvbOy12Q0i4Uf7QrlQtmC3HuPsbgU01D7SQSiNVPbtuPZoyD_GoIIH0ebVGxC0ipa44iqdMZEI-gbSGxbnhDVQGc45UN42mrK3EetCfFhYOX6x4oxZ722NXEDn41Y6Lez6EeFlcRqJ52XihWJqeJyhIFmG7HxCN7ttVs2wSGHsp"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Exterior | Desert</p>
+<h3 class="font-headline-md text-headline-md">Solstice Pavilion</h3>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Project 5: Interior Detail -->
+<div class="md:col-span-6 group project-card cursor-pointer overflow-hidden relative" data-category="interior"><div class="project-overlay absolute inset-0 bg-primary/40 backdrop-blur-md opacity-0 transition-opacity duration-300 flex items-center justify-center p-8 z-10">
+<p class="text-on-primary font-headline-sm text-center">The art of material detail</p>
+</div>
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="A close-up interior shot focusing on material textures. A slab of matte white marble meets a dark-stained oak cabinetry with a hidden handle. A single ceramic vase sits on the counter, holding a dried sculptural branch. The lighting is soft and directional, coming from a nearby window, creating gentle shadows and highlighting the high-quality craftsmanship of the finishes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHrIrNRHUy2Mgbd3USAtTsET15n_uFENc4ycPQCf4fA3V2V_-OkhODPkI0fU5KV0ak_1MpmnIqt8-Jd04FO_ZCY1TMt3eKXLL8cm0fyvJpxiBpezsJgEbNVFVwoBynCW4kDFV38N_Rxhz6q_EP8TT198DfPuP6ZdbP3XtlRqE1_oBLjJR5SSlGLxSijvr-kSB3-TJBlZY5dfu3XhONoTqux1yPfJH8CaNue2ReQydz47OIinWsZ07A2Cb95w4FW5J8zt4BAlViV6lU"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Interior | Details</p>
+<h3 class="font-headline-sm text-headline-sm">Tactile Symphony</h3>
+</div>
+</div>
+<!-- Project 6: Drafting/Layout -->
+<div class="md:col-span-6 group project-card cursor-pointer overflow-hidden relative" data-category="drafting"><div class="project-overlay absolute inset-0 bg-primary/40 backdrop-blur-md opacity-0 transition-opacity duration-300 flex items-center justify-center p-8 z-10">
+<p class="text-on-primary font-headline-sm text-center">Conceptualizing the future</p>
+</div>
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover transition-slow grayscale hover:grayscale-0" data-alt="An artistic architectural site plan rendering with a minimalist aesthetic. The drawing uses soft gray washes and crisp black lines to define a residential compound surrounded by structured gardens. Topographical lines are subtly visible, creating a sense of depth and terrain. The presentation is clean, museum-quality, and emphasizes a high-level conceptual overview of a project." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEmKoTt1sAwj78_JGWJvTxETcfbfoE2aRRqFZOCNoF-20JR2DzZEXJ08DeVgLJVqfSVZOgEiBL8LHKrCms3IAomJoElxJx61AIEn1F9fgKSggHSrJSZSg97m4vyHKIw8vvF3uWiRGwZEJMatz1yj_iq6w2IJBBMkx6HH7lXMc4RMunecPTBeqa2LQQ3FpQz3RntI4QLqO-x3dZjLsNIQgVuv3CBCW5PvYdkM5G2k8sJP__n9puye7x9eVIzdorsgbemhQ26v_GZqId"/>
+</div>
+<div class="mt-6">
+<p class="font-label-caps text-label-caps text-on-secondary-container mb-2">Drafting | Urban Planning</p>
+<h3 class="font-headline-sm text-headline-sm">Site Integration III</h3>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-on-surface/10 py-20">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-4">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-8">AESTHETICA</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-8">
+                    Crafting timeless environments through intentional design and architectural excellence.
+                </p>
+</div>
+<div class="md:col-span-2 md:col-start-7">
+<h4 class="font-label-caps text-label-caps text-primary mb-6">Studio</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Portfolio</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-caps text-label-caps text-primary mb-6">Social</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-caps text-label-caps text-primary mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms</a></li>
+</ul>
+</div>
+<div class="md:col-span-12 mt-20 pt-8 border-t border-on-surface/5">
+<p class="font-label-caps text-[10px] text-on-tertiary-container tracking-widest">
+                    © 2024 AESTHETICA ARCHITECTURAL STUDIO. ALL RIGHTS RESERVED.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        function filterProjects(category) {
+            // Update UI buttons
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active', 'text-primary');
+                btn.classList.add('text-on-surface-variant');
+            });
+            event.target.classList.add('active', 'text-primary');
+            event.target.classList.remove('text-on-surface-variant');
+
+            // Filter grid items
+            const projects = document.querySelectorAll('.project-card');
+            projects.forEach(project => {
+                if (category === 'all' || project.getAttribute('data-category') === category) {
+                    project.style.display = 'block';
+                    setTimeout(() => {
+                        project.style.opacity = '1';
+                        project.style.transform = 'translateY(0)';
+                    }, 50);
+                } else {
+                    project.style.opacity = '0';
+                    project.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        project.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+
+        // Project detail "navigation" micro-interaction
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('click', () => {
+                document.body.style.opacity = '0';
+                document.body.style.transition = 'opacity 0.5s ease-in-out';
+                setTimeout(() => {
+                    // Logic would navigate here
+                    location.reload(); 
+                }, 500);
+            });
+        });
+    </script>
+</body></html>
+
+<!-- Beranda - Dengan Profil Pemilik -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AESTHETICA | Architectural Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-background": "#1c1c1a",
+                "secondary-fixed": "#ffdea5",
+                "on-tertiary-fixed": "#1c1c1a",
+                "error-container": "#ffdad6",
+                "on-surface-variant": "#444748",
+                "on-error": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "inverse-surface": "#31302e",
+                "tertiary": "#000000",
+                "on-primary-fixed": "#1c1b1b",
+                "background": "#fcf9f5",
+                "surface-tint": "#5f5e5e",
+                "primary-fixed-dim": "#c8c6c5",
+                "surface": "#fcf9f5",
+                "on-primary-fixed-variant": "#474746",
+                "surface-dim": "#dcdad6",
+                "secondary-fixed-dim": "#e9c176",
+                "on-secondary-fixed": "#261900",
+                "primary-container": "#1c1b1b",
+                "surface-variant": "#e5e2de",
+                "on-tertiary-container": "#858480",
+                "on-primary": "#ffffff",
+                "secondary-container": "#fed488",
+                "tertiary-fixed-dim": "#c8c6c2",
+                "on-error-container": "#93000a",
+                "secondary": "#775a19",
+                "on-secondary-container": "#785a1a",
+                "on-secondary": "#ffffff",
+                "outline": "#747878",
+                "on-secondary-fixed-variant": "#5d4201",
+                "inverse-on-surface": "#f3f0ec",
+                "on-primary-container": "#858383",
+                "surface-container-high": "#eae8e4",
+                "tertiary-fixed": "#e5e2de",
+                "surface-container": "#f0ede9",
+                "surface-bright": "#fcf9f5",
+                "on-tertiary-fixed-variant": "#474744",
+                "tertiary-container": "#1c1c1a",
+                "primary-fixed": "#e5e2e1",
+                "surface-container-highest": "#e5e2de",
+                "primary": "#000000",
+                "outline-variant": "#c4c7c7",
+                "error": "#ba1a1a",
+                "inverse-primary": "#c8c6c5",
+                "on-surface": "#1c1c1a",
+                "surface-container-low": "#f6f3ef"
+            },
+            "borderRadius": {
+                "DEFAULT": "0px",
+                "lg": "0px",
+                "xl": "0px",
+                "full": "9999px"
+            },
+            "spacing": {
+                "margin-desktop": "80px",
+                "margin-mobile": "20px",
+                "container-max": "1440px",
+                "unit": "8px",
+                "gutter": "32px",
+                "margin-tablet": "40px"
+            },
+            "fontFamily": {
+                "headline-sm": ["Playfair Display"],
+                "body-lg": ["Montserrat"],
+                "body-md": ["Montserrat"],
+                "headline-md": ["Playfair Display"],
+                "display-lg-mobile": ["Playfair Display"],
+                "display-lg": ["Playfair Display"],
+                "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        .text-stroke {
+            -webkit-text-stroke: 1px currentColor;
+            color: transparent;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-on-surface/10">
+<div class="flex justify-between items-center h-20 px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm tracking-tighter text-on-surface" href="#">AESTHETICA</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-primary transition-colors duration-300" href="#portfolio">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#services">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<button class="px-8 py-3 bg-primary text-on-primary font-label-caps text-label-caps hover:opacity-80 transition-opacity active:opacity-60">
+                Inquiry
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 hover:scale-105" data-alt="A cinematic, high-resolution shot of a sprawling modern architectural masterpiece at dusk. The building features vast glass walls, cantilevered concrete overhangs, and warm interior lighting that spills onto a minimalist stone patio. The sky is a deep twilight blue, contrasting with the soft beige and charcoal tones of the structure. The overall mood is one of quiet luxury and architectural precision, consistent with a high-end minimalist design system." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtNC8242XoAbEq-LBAKCoDlZqOsoRf36453UHMEiTNT_owhXZUQSHoKvRrJ4mvclJTLVCb_9M-Ibuh_h75wLvLWIH41likm-5sA1z1mn-923ITy_Px4JAtJXdaOARvWECLAe6-nfPRg_d4gYawsvRrFXtuWnMl91xGixKg8CFBETm3plBVbB3m-xOqI7esdQa4E_oLd3Rok1XikRGG85DiI7JpJNJEGaZeNYBcJ9ZBAcgJOETGXSdwMpFTjIX1XIhmSSWTzlIOR-2l')"></div>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<div class="relative z-10 px-5 md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-4xl">
+<h1 class="font-display-lg-mobile md:text-display-lg md:font-display-lg text-white mb-8 reveal">
+                    Defining the Luxury <br/>of <span class="italic font-normal">Space</span>
+</h1>
+<p class="font-body-lg text-body-lg text-white/80 max-w-xl mb-12 reveal" style="transition-delay: 200ms;">
+                    We craft architectural narratives where minimalism meets emotion. Precision-engineered spaces designed for the contemporary lifestyle.
+                </p>
+<div class="reveal" style="transition-delay: 400ms;">
+<a class="inline-flex items-center gap-4 group" href="#portfolio">
+<span class="px-10 py-5 bg-white text-primary font-label-caps text-label-caps group-hover:bg-primary group-hover:text-white transition-all duration-300">View Projects</span>
+<span class="material-symbols-outlined text-white group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce opacity-50">
+<span class="font-label-caps text-[10px] tracking-widest text-white">SCROLL</span>
+<div class="w-[1px] h-10 bg-white"></div>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-40 bg-surface" id="about">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 reveal">
+<span class="font-label-caps text-label-caps text-on-tertiary-container block mb-6">OUR PHILOSOPHY</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">Modern Minimalism is more than an aesthetic—it is a discipline of clarity.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                    At AESTHETICA, we believe that every line serves a purpose. Our approach removes the superfluous to celebrate the essential, creating environments that promote tranquility, focus, and enduring value.
+                </p>
+<div class="flex gap-12 mt-12">
+<div>
+<div class="font-headline-sm text-headline-sm text-primary">15+</div>
+<div class="font-label-caps text-[10px] text-on-tertiary-container">YEARS OF DESIGN</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary">240</div>
+<div class="font-label-caps text-[10px] text-on-tertiary-container">PROJECTS COMPLETED</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 reveal" style="transition-delay: 300ms;">
+<div class="aspect-[4/5] relative">
+<img class="w-full h-full object-cover" data-alt="A black and white close-up shot of a minimalist concrete staircase with sharp, clean lines and dramatic lighting. Shadows create geometric patterns against the smooth surface, emphasizing the sculptural quality of architectural design. The image reflects professional authority and the 'Modern Minimalism' philosophy of AESTHETICA." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC03_kxwgB8k9SA7o1h3rFP1aKi8YhUZyJ_2eeo4KGHgYTzjVWq_hN1pFsWRLWSqetA2CNRXSiRZQ0M64wq2-3eMCW6ejoxppva4ciZvTbhV99lwPki925PTsIMjUWj9_Nlw6huZGUWl_uiLdyOT4y7sZ1ye1jRDJVgR6pxjVORPFNw1BRoRutHlo5Vu2wgjQEi0TU7wgGizJm1xGtnnrta-zKaTMGE8WRE-cl8rdQUm8-wYTrFM9iDX7OIX8c8wODqbX3HZvvIM3oW"/>
+<div class="absolute -bottom-8 -left-8 w-48 h-48 bg-primary p-8 hidden md:block">
+<span class="font-label-caps text-on-primary text-label-caps leading-tight block">ESTABLISHED IN THE PURSUIT OF PERFECTION.</span>
+</div>
+</div>
+</div>
+</div>
+</section><section class="py-40 bg-surface-container-low" id="profile">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 reveal">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A professional, high-end portrait of Elias Vance, the founder of AESTHETICA. He is dressed in a minimalist black turtleneck, looking thoughtfully off-camera. The background is a soft-focus architectural space with clean lines and natural light, reflecting his design philosophy of clarity and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsKBvVAjMYBPQrfa2YTVLleGDyxaB9ZzzoT4NlEUApUtVqHy9ufD9sKhNFgsEeen_FN924z2hdw3e2kF9AaIcdZftwlDQ0uQExhsvoLlkty2DeHJ8BRLKeAlj43PXpvBpaW9qF24pRuIItE1-kU4RfBVPoNWKcgjoedE2dJ7BmVVEEFuic_e-NfKSPA0FJ9N1ApwtVzxbNGhequrrJHtDFw5E-HlnyDRPv4vyFpt7Y8GPsu5MWQqPtEE4AexeAxan4JDImfYIq9HCS"/>
+</div>
+</div>
+<div class="md:col-span-5 md:col-start-8 reveal" style="transition-delay: 200ms;">
+<span class="font-label-caps text-label-caps text-on-tertiary-container block mb-6">LEADERSHIP</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">The Visionary Behind AESTHETICA</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+        With over two decades of experience in high-end residential and commercial architecture, Elias Vance has established himself as a leading voice in modern minimalism. His work is characterized by a profound respect for materials and a relentless pursuit of spatial harmony.
+      </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+        "Architecture is not just about building structures; it's about choreographing the human experience within a space. We don't just design walls; we design the light, the silence, and the emotion that lives between them."
+      </p>
+<div class="pt-8 border-t border-on-surface/10">
+<div class="font-headline-sm text-headline-sm text-primary mb-1">Elias Vance</div>
+<div class="font-label-caps text-[10px] text-on-tertiary-container">FOUNDER &amp; PRINCIPAL ARCHITECT</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-40 bg-surface-container-low" id="services">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-24 reveal">
+<h2 class="font-headline-md text-headline-md text-on-surface">Multidisciplinary Excellence</h2>
+<div class="w-12 h-[2px] bg-primary mx-auto mt-6"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface p-12 border border-on-surface/5 group hover:bg-primary transition-all duration-500 reveal">
+<div class="mb-12">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-5xl transition-colors duration-500">deck</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-6 text-on-surface group-hover:text-on-primary transition-colors duration-500">Exterior Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-primary/70 transition-colors duration-500 mb-8">
+                        Sculpting structures that harmonize with their surroundings through innovative materials and bold silhouettes.
+                    </p>
+<div class="h-px w-0 group-hover:w-full bg-on-primary transition-all duration-500"></div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface p-12 border border-on-surface/5 group hover:bg-primary transition-all duration-500 reveal" style="transition-delay: 150ms;">
+<div class="mb-12">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-5xl transition-colors duration-500">chair_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-6 text-on-surface group-hover:text-on-primary transition-colors duration-500">Interior Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-primary/70 transition-colors duration-500 mb-8">
+                        Curating bespoke interior experiences defined by tactile textures, intentional lighting, and a neutral, calming palette.
+                    </p>
+<div class="h-px w-0 group-hover:w-full bg-on-primary transition-all duration-500"></div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface p-12 border border-on-surface/5 group hover:bg-primary transition-all duration-500 reveal" style="transition-delay: 300ms;">
+<div class="mb-12">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-5xl transition-colors duration-500">architecture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-6 text-on-surface group-hover:text-on-primary transition-colors duration-500">Technical Drafting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-primary/70 transition-colors duration-500 mb-8">
+                        High-precision architectural blueprints and BIM modeling that bridge the gap between visionary concept and reality.
+                    </p>
+<div class="h-px w-0 group-hover:w-full bg-on-primary transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="py-40" id="portfolio">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row md:justify-between md:items-end mb-20 gap-8 reveal">
+<div>
+<span class="font-label-caps text-label-caps text-on-tertiary-container block mb-4">SELECTED WORKS</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Curated Environments</h2>
+</div>
+<a class="font-label-caps text-label-caps border-b border-primary pb-2 hover:opacity-70 transition-opacity" href="#">EXPLORE ALL PROJECTS</a>
+</div>
+<div class="grid md:grid-cols-12 gap-gutter">
+<!-- Project 1 -->
+<div class="md:col-span-8 group overflow-hidden reveal">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="A wide-angle exterior view of a modernist villa with an infinity pool reflecting a minimalist glass facade. The lighting is low and warm, creating a high-contrast architectural photograph with deep blacks and bright whites. The composition spans the entire frame, showcasing the scale and quiet authority of the design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqPjzaOIq5TmuvupdCDzPcWqNODlQxm7b-f0msn12mtn3L_RUmtEgr8nw9wkTP8xyR6QUiFyOBgPn1groDblRHPif99D25c6rKqhvRkcWCrNHTGXyobD0vpmSur8V3AyjMDOHFiBJAJoL2tNVvxz5Jfylw-FexSQc83uvMYLjJKen5hXKf3BNbZo0vO5sephhtDh8bldWcJYC24hz2-GadE-_ercY4mDV8r7lCROOmn46GP-e1xrQ9bpNbY2tDJflAlY3SK3TnSXic"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">THE REFLECTION VILLA</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">EXTERIOR / MALIBU</p>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="md:col-span-4 group overflow-hidden reveal" style="transition-delay: 200ms;">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="An interior shot of a minimalist living room featuring a single designer lounge chair, a large abstract black painting, and a thin-framed floor-to-ceiling window. Soft, natural morning light creates long, subtle shadows on the light oak floor. The scene is incredibly peaceful, emphasizing a 'less is more' lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrsbxP7ZEicMB3fJvUgnEYRGcW0lgFev71QXKoW2NTYmD514XHrKrAg6jaqrWuRqu3kQufPcgKJuqXOPAdMTR7_q9qipPIE9ItVptJ_qiVY2r_0bBmS4Dvvfx0NTxlBSvEz-Jgi7Uv_bmGGYZlidpCt0eeajClvww1Ui7Y4N7TsbWLHP8_hls2udl6gFbapomPtZEuAvXs3OXJ0qf0tG-CI7tiu1ORT7V6I-W8_j1zVfzTqS2Ozcm5WpAt7iI_eegAMICGz3SxoAo_"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">ZEN APARTMENT</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">INTERIOR / TOKYO</p>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="md:col-span-5 group overflow-hidden reveal" style="transition-delay: 100ms;">
+<div class="aspect-square relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="A high-tech technical drafting workshop showing a sleek wooden desk with a minimalist computer setup and detailed architectural blueprints laid out. The workspace is illuminated by a single warm desk lamp, creating a mood of professional craftsmanship and attention to detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhZYtItb75s4CdwrNIomga2r-ndWwaRiIiDRZCSvrrhBmpGDy-rm4WMWwN1erwoUpaH1gvyW47WdjsL_fyGhShyYMKXML-0hCtzxt13B3jvwKteo1AO6LF9Ey0Tvgl3CFsE5OIbgO2enJOzthKxBXtN4KFUJ78nOtl4wauaXQj_QfMRTOjWJ2vNKNaaBD2UQASuFUGAAO2OaeS8mr6bT9ZYy0YUWh6NvEeLZEL8mdu_Zdh2Q7c2SgMISEOuih1PzU0uP1q7IcDTysj"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">STUDIO MANIFESTO</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">DRAFTING / LONDON</p>
+</div>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="md:col-span-7 group overflow-hidden reveal" style="transition-delay: 300ms;">
+<div class="aspect-[16/9] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="A contemporary concrete museum building with sharp, intersecting geometric volumes. The facade features horizontal slit windows that create a rhythmic pattern. The building is surrounded by a sea of white gravel and a single olive tree, representing a perfect union of architectural minimalism and nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwqtqLzE8HmOsmt8vlVZEsCoSWCEqy-4c7JBP0fkoMXggz2o9e0cWFoyxk7bqafXVnj0boKkuMdD-F42T1RUbjIGE4eQqb5uMiJKR8an4pjA0JbsXP1mpRnTL_CgEu7-kxV60Gk1rYXe_v3lrQWZMXaFDPAawIXm9qSoaFF-BptfqVcb0I2cL70QaMJLRDIa133K6eXN25kktW3nC2awtta98tEGEreJpznqttsUwW1r3s0zwYERnpNFEN23nWRISQH0cwtowdosKO"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">MONOLITH CENTER</h4>
+<p class="font-label-caps text-white/70 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">COMMERCIAL / MILAN</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-40 bg-on-background text-white">
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto text-center reveal">
+<span class="material-symbols-outlined text-surface-variant text-5xl mb-12">format_quote</span>
+<div class="relative overflow-hidden h-64" id="testimonial-slider">
+<div class="testimonial-item absolute inset-0 transition-opacity duration-1000">
+<p class="font-headline-md text-headline-md mb-12 max-w-3xl mx-auto leading-tight">
+                        "AESTHETICA transformed our vision into a structural reality that feels both timeless and innovative."
+                    </p>
+<div class="font-label-caps text-label-caps text-surface-variant">ELIAS VANCE | CEO, VANCE PROPERTIES</div>
+</div>
+<div class="testimonial-item absolute inset-0 transition-opacity duration-1000 opacity-0">
+<p class="font-headline-md text-headline-md mb-12 max-w-3xl mx-auto leading-tight">
+                        "The precision in their drafting and the elegance of their interior choice is simply unparalleled."
+                    </p>
+<div class="font-label-caps text-label-caps text-surface-variant">SARAH JENKINS | PRIVATE COLLECTOR</div>
+</div>
+</div>
+<div class="flex justify-center gap-4 mt-12">
+<button class="w-12 h-12 border border-white/20 flex items-center justify-center hover:bg-white hover:text-primary transition-all" onclick="prevTestimonial()">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 border border-white/20 flex items-center justify-center hover:bg-white hover:text-primary transition-all" onclick="nextTestimonial()">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-40 bg-surface relative overflow-hidden" id="contact">
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary to-transparent"></div>
+</div>
+<div class="px-5 md:px-margin-desktop max-w-container-max mx-auto text-center reveal">
+<h2 class="font-display-lg-mobile md:text-display-lg md:font-display-lg text-on-surface mb-12">
+                Let's Build Your <br/>Dream Space
+            </h2>
+<div class="flex flex-col md:flex-row justify-center gap-6">
+<a class="px-12 py-5 bg-primary text-on-primary font-label-caps text-label-caps hover:bg-on-surface-variant transition-colors" href="mailto:hello@aesthetica.com">START A CONVERSATION</a>
+<a class="px-12 py-5 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-colors" href="#portfolio">VIEW ALL PROJECTS</a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-on-background py-20 border-t border-on-surface/10 dark:border-surface/10">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-5 md:px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-4 mb-12 md:mb-0">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-surface mb-8 block" href="#">AESTHETICA</a>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container max-w-xs">
+                    Global studio crafting architectural minimalist spaces with precision and passion.
+                </p>
+</div>
+<div class="md:col-span-2 mb-12 md:mb-0">
+<h5 class="font-label-caps text-label-caps text-on-surface dark:text-surface mb-6">STUDIO</h5>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">About</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Projects</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">News</a></li>
+</ul>
+</div>
+<div class="md:col-span-2 mb-12 md:mb-0">
+<h5 class="font-label-caps text-label-caps text-on-surface dark:text-surface mb-6">CONNECT</h5>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Instagram</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">LinkedIn</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Vimeo</a></li>
+</ul>
+</div>
+<div class="md:col-span-4">
+<h5 class="font-label-caps text-label-caps text-on-surface dark:text-surface mb-6">LEGAL</h5>
+<ul class="space-y-4 mb-12">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+<p class="font-body-md text-[12px] text-on-surface-variant/60 dark:text-on-tertiary-container/40">
+                    © 2024 AESTHETICA ARCHITECTURAL STUDIO. ALL RIGHTS RESERVED.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Scroll Reveal Interaction
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Testimonial Slider Logic
+        let currentTestimonial = 0;
+        const items = document.querySelectorAll('.testimonial-item');
+
+        function showTestimonial(index) {
+            items.forEach((item, i) => {
+                item.style.opacity = i === index ? '1' : '0';
+                item.style.pointerEvents = i === index ? 'auto' : 'none';
+            });
+        }
+
+        function nextTestimonial() {
+            currentTestimonial = (currentTestimonial + 1) % items.length;
+            showTestimonial(currentTestimonial);
+        }
+
+        function prevTestimonial() {
+            currentTestimonial = (currentTestimonial - 1 + items.length) % items.length;
+            showTestimonial(currentTestimonial);
+        }
+
+        // Auto-advance testimonials
+        setInterval(nextTestimonial, 6000);
+
+        // Simple Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>
